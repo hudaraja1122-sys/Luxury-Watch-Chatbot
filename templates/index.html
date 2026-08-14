@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot</title>
+    <!--Fixed comma to a period here-->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+</head>
+<body>
+    <div class="app">
+        <!--Header-->
+        <header class="app-header">
+            <h1>AI Chat</h1>
+            <p>powered by Flask</p>
+        </header>
+
+        <!--Chat messages-->
+        <main class="chat-window" id="chat">
+            <div class="message bot">
+                Hello! I'm your AI assistant.
+            </div>
+        </main>
+
+        <!--input area-->
+        <footer class="chat-input">
+            <!--Removed extra comma here-->
+            <input type="text" placeholder="Type your message..."  id="message"/>
+            <button id="send-btn">Send</button>
+        </footer>
+    </div>
+    <script Src="{{ url_for('static', filename='chat.js') }}"></script>
+
+</body>
+</html>
